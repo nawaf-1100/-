@@ -1,0 +1,32 @@
+Creating a new Next.js app in /workspace/ai-commerce-content.
+
+Using npm.
+
+Initializing project with template: app-tw 
+
+
+Installing dependencies:
+- react
+- react-dom
+- next
+
+Installing devDependencies:
+- typescript
+- @types/node
+- @types/react
+- @types/react-dom
+- @tailwindcss/postcss
+- tailwindcss
+- eslint
+- eslint-config-next
+- @eslint/eslintrc
+
+
+added 336 packages, and audited 337 packages in 15s
+
+138 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+Success! Created ai-commerce-content at /workspace/ai-commerce-content
+
